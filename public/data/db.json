@@ -1,0 +1,138 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "userId": 101,
+      "username": "raaj_kumar",
+      "profilePic": "/assets/profilepic-1.jpg",
+      "image": "/assets/naturepic-1.jpg",
+      "caption": "Building my Instagram clone using React 🔥",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Nice work bro 🔥"
+        },
+        {
+          "user": "frontend_girl",
+          "comment": "Looks clean 👌"
+        }
+      ],
+      "timestamp": "2025-12-20T10:30:00"
+    },
+    {
+      "id": "2",
+      "userId": 102,
+      "username": "dev_sai",
+      "profilePic": "/assets/profilepic-2.jpeg",
+      "image": "/assets/naturepic-2.jpg",
+      "caption": "React + JSON = ❤️",
+      "likes": 89,
+      "comments": [
+        {
+          "user": "raaj_kumar",
+          "comment": "Awesome post 🔥"
+        }
+      ],
+      "timestamp": "2025-12-19T18:15:00"
+    },
+    {
+      "id": "3",
+      "userId": 103,
+      "username": "ui_designer",
+      "profilePic": "/assets/profilepic-3.jpg",
+      "image": "/assets/naturepic-3.webp",
+      "caption": "UI matters more than you think ✨",
+      "likes": 210,
+      "comments": [
+        {
+          "user": "dev_sai",
+          "comment": "Clean design 🔥"
+        },
+        {
+          "user": "raaj_kumar",
+          "comment": "Loved the colors 😍"
+        }
+      ],
+      "timestamp": "2025-12-18T09:45:00"
+    },
+    {
+      "id": "4",
+      "userId": 104,
+      "username": "mern_master",
+      "profilePic": "/assets/profilepic-4.jpg",
+      "image": "/assets/naturepic-4.jpeg",
+      "caption": "MERN stack grind 💻",
+      "likes": 156,
+      "comments": [
+        {
+          "user": "ui_designer",
+          "comment": "🔥🔥🔥"
+        }
+      ],
+      "timestamp": "2025-12-17T21:10:00"
+    }
+  ],
+  "profile": {
+    "userId": 101,
+    "username": "RAAJ",
+    "profilePic": "/assets/profilepic-1.jpg"
+  },
+  "suggestions": [
+    {
+      "userId": 101,
+      "username": "raaj",
+      "profilePic": "/assets/profilepic-1.jpg",
+      "id": "e6bf"
+    },
+    {
+      "userId": 102,
+      "username": "dev_sai",
+      "profilePic": "/assets/profilepic-2.jpeg",
+      "id": "d813"
+    },
+    {
+      "userId": 103,
+      "username": "ui_designer",
+      "profilePic": "/assets/profilepic-3.jpg",
+      "id": "880e"
+    },
+    {
+      "userId": 104,
+      "username": "mern_master",
+      "profilePic": "/assets/profilepic-4.jpg",
+      "id": "50f9"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "userId": 101,
+      "username": "raaj_kumar",
+      "profilePic": "/assets/profilepic-1.jpg",
+      "image": "/assets/story-1.jpg"
+    },
+    {
+      "id": "2",
+      "userId": 102,
+      "username": "dev_sai",
+      "profilePic": "/assets/profilepic-2.jpeg",
+      "image": "/assets/story-2.jpg"
+    },
+    {
+      "id": "3",
+      "userId": 103,
+      "username": "ui_designer",
+      "profilePic": "/assets/profilepic-3.jpg",
+      "image": "/assets/story-3.jpg"
+    },
+    {
+      "id": "4",
+      "userId": 104,
+      "username": "mern_master",
+      "profilePic": "/assets/profilepic-4.jpg",
+      "image": "/assets/story-4.jpg"
+    }
+  ],
+  "follower": []
+}
